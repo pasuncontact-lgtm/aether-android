@@ -1,0 +1,10 @@
+{
+  "name": "Aether Android",
+  "short_name": "Aether",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090914",
+  "theme_color": "#090914",
+  "description": "Aether assistant Android prototype",
+  "icons": []
+}
